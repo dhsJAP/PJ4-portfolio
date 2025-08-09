@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Đặng Quốc Bảo - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">Barry Wheels</div>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#about">Giới thiệu</a></li>
+                    <li><a href="#skills">Kỹ năng</a></li>
+                    <li><a href="#projects">Dự án</a></li>
+                    <li><a href="#contact">Liên hệ</a></li>
+                </ul>
+                <div class="mobile-menu" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="avatar">山</div>
+                    <h1>Đặng Quốc Bảo</h1>
+                    <p class="slogan">Nhà thiết kế UI/UX phong cách Japan</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>Giới thiệu</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Xin chào! Tôi là Bảo, một trong những người đẹp trai nhất Việt Nam</p>
+                        <p>Tôi có hơn nửa năm kinh nghiệm trong lĩnh vực thiết kế, chuyên về giao diện người dùng, trải nghiệm người dùng và phát triển frontend. Mục tiêu của tôi là tạo ra những sản phẩm không chỉ đẹp mắt mà còn thực sự hữu ích cho người dùng.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">69</span>
+                            <span class="stat-label">Dự án hoàn thành</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">96+</span>
+                            <span class="stat-label">Năm kinh nghiệm</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">36+</span>
+                            <span class="stat-label">Khách hàng hài lòng</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Tận tâm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2>Kỹ năng</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>UI Design</h3>
+                        <p>Thiết kế giao diện người dùng đẹp mắt và trực quan với Adobe XD, Figma và Sketch</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">👤</div>
+                        <h3>UX Research</h3>
+                        <p>Nghiên cứu người dùng, phân tích hành vi và tối ưu trải nghiệm người dùng</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">💻</div>
+                        <h3>Frontend Development</h3>
+                        <p>Phát triển giao diện với HTML5, CSS3, JavaScript và các framework hiện đại</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">📱</div>
+                        <h3>Responsive Design</h3>
+                        <p>Thiết kế responsive tương thích với mọi thiết bị từ mobile đến desktop</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>Dự án</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">🏪</div>
+                        <div class="project-content">
+                            <h3>E-commerce Platform</h3>
+                            <p>Thiết kế và phát triển nền tảng thương mại điện tử với giao diện tối giản, tập trung vào trải nghiệm mua sắm mượt mà.</p>
+                            <div class="project-tags">
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                            </div>
+                            <a href="#" class="project-link">Xem chi tiết →</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">📱</div>
+                        <div class="project-content">
+                            <h3>Mobile Banking App</h3>
+                            <p>Ứng dụng ngân hàng di động với thiết kế an toàn, trực quan và dễ sử dụng cho mọi lứa tuổi.</p>
+                            <div class="project-tags">
+                                <span class="tag">Mobile UI</span>
+                                <span class="tag">Figma</span>
+                                <span class="tag">Prototyping</span>
+                            </div>
+                            <a href="#" class="project-link">Xem chi tiết →</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">🌸</div>
+                        <div class="project-content">
+                            <h3>Japanese Culture Website</h3>
+                            <p>Website giới thiệu văn hóa Nhật Bản với thiết kế lấy cảm hứng từ nghệ thuật truyền thống Nhật.</p>
+                            <div class="project-tags">
+                                <span class="tag">Web Design</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">Animation</span>
+                            </div>
+                            <a href="#" class="project-link">Xem chi tiết →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Liên hệ</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Thông tin liên hệ</h3>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <strong>Email</strong><br />
+                                danghongquocbao@gmail.com
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <strong>Điện thoại</strong><br />
+                                +84 68686868
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <strong>Địa chỉ</strong><br />
+                                Ichikawa,Japan
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form>
+                            <div class="form-group">
+                                <label for="name">Họ tên</label>
+                                <input type="text" id="name" name="name" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Tin nhắn</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn">Gửi tin nhắn</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div>
+                <p>&copy; 2025 Đặng Quốc Bảo. Tất cả quyền được bảo lưu.</p>
+            </div>
+            <div class="social-links">
+                <a href="#" title="LinkedIn">💼</a>
+                <a href="#" title="GitHub">🐱</a>
+                <a href="#" title="Dribbble">🏀</a>
+                <a href="#" title="Behance">🎨</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

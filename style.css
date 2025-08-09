@@ -1,0 +1,197 @@
+/* Font family lấy cảm hứng từ chữ Kanji cổ và nét mộc mạc */
+body {
+    font-family: 'Sawarabi Mincho', serif;
+    background: #f4efe1;
+    color: #3e2c23;
+    margin: 0;
+    line-height: 1.6;
+}
+
+a {
+    color: #8b4d32;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Navbar */
+header {
+    background: #e2d7c1;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(62, 44, 35, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-family: 'Kosugi Maru', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #6e4a35;
+    letter-spacing: 0.1em;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.8rem;
+}
+
+.nav-links li a {
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.nav-links li a:hover {
+    background: #c9b38e;
+}
+
+/* Sections */
+.section {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+
+/* About */
+.about-container {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.portrait-frame {
+    border: 6px solid #6e4a35;
+    border-radius: 50%;
+    overflow: hidden;
+    width: 180px;
+    height: 180px;
+    flex-shrink: 0;
+    box-shadow: 4px 4px 10px rgba(110, 74, 53, 0.3);
+}
+
+.portrait-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: #5c4033;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    max-width: 600px;
+}
+
+/* Skills */
+.skills-list {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.skills-list li {
+    background: #d1c4b2;
+    padding: 0.8rem 1.2rem;
+    margin: 0.5rem;
+    border-radius: 6px;
+    box-shadow: 2px 2px 6px rgba(110, 74, 53, 0.15);
+    font-weight: 600;
+    color: #5a3f27;
+}
+
+/* Projects */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.project-card {
+    background: #efe6d6;
+    border: 2px solid #6e4a35;
+    border-radius: 12px;
+    box-shadow: 4px 4px 8px rgba(110, 74, 53, 0.2);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 2px solid #6e4a35;
+}
+
+.project-card h3 {
+    margin: 1rem;
+    color: #5a3f27;
+    font-weight: 700;
+}
+
+.project-card p {
+    margin: 0 1rem 1.2rem 1rem;
+    color: #6e543d;
+}
+
+/* Contact */
+#contact {
+    text-align: center;
+}
+
+#contact a {
+    font-weight: 700;
+}
+
+/* Footer */
+footer {
+    background: #6e4a35;
+    color: #f4efe1;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.05em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .skills-list {
+        flex-direction: column;
+        align-items: center;
+    }
+}
